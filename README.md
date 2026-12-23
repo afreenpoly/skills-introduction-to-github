@@ -13,6 +13,23 @@ _Get started using GitHub in less than an hour._
 
 </header>
 
+## Revisit the exercise
+
+Completed GitHub Skills exercise covering branches, commits, pull requests and merging. Read [PROFILE.md](PROFILE.md) to see the file created during the exercise. With Git installed, use a local branch to practice and inspect the history.
+
+```sh
+git clone https://github.com/afreenpoly/skills-introduction-to-github.git
+cd skills-introduction-to-github
+git log --oneline -5
+git switch -c practice-profile
+```
+
+Edit `PROFILE.md` locally and run `git diff -- PROFILE.md` to inspect the change. No application server is required. Pull requests and course checks run on GitHub.
+
+[Course steps](.github/steps) · [GitHub Actions workflows](.github/workflows)
+
+The course is already complete. The original completion notes follow.
+
 <!--
   <<< Author notes: Finish >>>
   Review what we learned, ask for feedback, provide next steps.
